@@ -381,7 +381,7 @@ name: embryonic cycle 2
 def: "The second mitotic cell cycle of embryogenesis. This occurs synchronously across the embryo." [FlyBase:FBrf0049535]
 comment: Temporal ordering number - 60.
 is_a: FBdv:00007011 ! embryonic cycle
-relationship: FBdv:00018001 FBdv:00005293 ! substage of embryonic stage 2
+relationship: FBdv:00018001 FBdv:00005291 ! substage of embryonic stage 1
 relationship: RO:0002087 FBdv:00005292 ! immediately preceded by embryonic cycle 1
 
 [Term]
